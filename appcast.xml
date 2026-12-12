@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SideMirror</title>
+    <item>
+      <title>Version 2.15</title>
+      <pubDate>Sat, 12 Dec 2026 16:14:18 -0600</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>2.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>SideMirror now keeps itself up to date. It checks for a new version once a day and asks before installing it.</p>
+<ul>
+<li>Check for Updates… in the menu bar menu, and in Settings &gt; About, checks now.</li>
+<li>Settings &gt; General &gt; Updates turns the daily check off, or lets updates install without asking.</li>
+<li>About SideMirror and Help are in the menu bar menu. Help explains what SideMirror does and how to use it.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15/SideMirror-2.15.dmg" length="3228680" type="application/octet-stream" sparkle:edSignature="yaWnobL+kLVFO8CDVhCVMIQcKLSXiwcPYuHREnVETaMon2t+/GQTBE3YrESfaWn9qPcvvYYvQgvIm78trNdYAA=="/>
+    </item>
+  </channel>
+</rss>
