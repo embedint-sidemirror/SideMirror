@@ -3,6 +3,20 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.3</title>
+      <pubDate>Sat, 12 Dec 2026 16:46:52 -0600</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>2.15.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Help now has its own tab in Settings.</p>
+<ul>
+<li>Help in the menu opens Settings on the Help tab, where you can scroll through the help.</li>
+<li>Open Help in a Separate Window, at the top right of the Help tab, opens the help in a window of its own, to the right of Settings.</li>
+<li>Settings… in the menu always opens on General.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.3/SideMirror-2.15.3.dmg" length="3225836" type="application/octet-stream" sparkle:edSignature="mwKgEkSGscoHLw+RLcyn97VM9Xh03UeVkKB1rNnRamfgCNaid/c7jR/t0zMg8L5TPmSEYWwfHy+shJCX1XDkDw=="/>
+    </item>
+    <item>
       <title>Version 2.15</title>
       <pubDate>Sat, 12 Dec 2026 16:14:18 -0600</pubDate>
       <sparkle:version>31</sparkle:version>
