@@ -65,7 +65,7 @@ SideMirror checks for a new version once a day and asks before installing it. To
 
 ## Help
 
-Choose Help in the SideMirror menu for a short guide to what SideMirror does and how to use it.
+Choose Help in the SideMirror menu for a short guide to what SideMirror does and how to use it. It opens in Settings > Help, where Open Help in a Separate Window gives it a window of its own.
 
 ---
 
