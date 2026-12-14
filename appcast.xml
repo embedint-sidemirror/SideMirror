@@ -3,6 +3,24 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.7</title>
+      <pubDate>Mon, 14 Dec 2026 16:48:41 -0600</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>2.15.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Open at Login that waits for approval, less work while the cards follow the Dock, and a round of smaller fixes.</p>
+<ul>
+<li>When macOS is waiting for your approval before SideMirror can open at login, Settings now keeps Open at login ticked and says so, with a button that opens Login Items in System Settings.</li>
+<li>While the cards follow an icon along the Dock, SideMirror stops redrawing once nothing is moving and starts again when the pointer moves, which saves battery.</li>
+<li>Closing or raising a window in an app that has stopped answering holds up SideMirror for half a second at most, not a full second.</li>
+<li>The cards no longer briefly show the old set after a window closes or the icon moves, and a click while the cards are folding away is ignored.</li>
+<li>A Dock or Jetty read that fails partway keeps the last good read, and SideMirror keeps retrying the Dock connection while a menu is open.</li>
+<li>A late hover from the Dock no longer keeps the cards open after the pointer has left.</li>
+<li>Check for Updates brings its window to the front.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.7/SideMirror-2.15.7.dmg" length="3245614" type="application/octet-stream" sparkle:edSignature="8s65cZZZXVWwgliCeTLNao8ga8+1tirMsqlCgbojk2OItub/qDQwoZV7ZsxCwwFeRbaCNmMhQRJq5kpfBaehAg=="/>
+    </item>
+    <item>
       <title>Version 2.15.6</title>
       <pubDate>Mon, 14 Dec 2026 15:43:33 -0600</pubDate>
       <sparkle:version>35</sparkle:version>
