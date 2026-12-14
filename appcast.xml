@@ -3,6 +3,18 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.5</title>
+      <pubDate>Mon, 14 Dec 2026 13:05:55 -0600</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>2.15.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A fix for blurry text on the cards.</p>
+<ul>
+<li>Account and tab strips could show fuzzy, bold text when the app had no open windows (the + card), until the app was opened. SideMirror now redraws any card text that was drawn at the wrong resolution once the cards settle.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.5/SideMirror-2.15.5.dmg" length="3226511" type="application/octet-stream" sparkle:edSignature="NMdhQPTzNC36CQjZEmF0MC7aNO5XryIbtMmqXkH/q6hH9fXbb0mbgwQbuLlrfezIe/7s49R6U75YSxP9+6YAAQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.4</title>
       <pubDate>Mon, 14 Dec 2026 10:30:38 -0600</pubDate>
       <sparkle:version>33</sparkle:version>
