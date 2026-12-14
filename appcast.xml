@@ -3,6 +3,19 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.4</title>
+      <pubDate>Mon, 14 Dec 2026 10:30:38 -0600</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>2.15.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes for Jetty docks on the right side of the screen.</p>
+<ul>
+<li>The cards now open right beside a Jetty dock on the right, not far to its left.</li>
+<li>Hovering an icon in a Jetty dock shows that app's windows, even when Apple's Dock is on the same side underneath it.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.4/SideMirror-2.15.4.dmg" length="3224327" type="application/octet-stream" sparkle:edSignature="N75YMMSIns8PE9Zcv7eVWko0F/hlFN4j+Mi7kaXt2LAn4Vp7xOqW6joNiK8ZTttW4q4st4Y+QEUqz7lIaLI9Bw=="/>
+    </item>
+    <item>
       <title>Version 2.15.3</title>
       <pubDate>Sat, 12 Dec 2026 16:46:52 -0600</pubDate>
       <sparkle:version>32</sparkle:version>
