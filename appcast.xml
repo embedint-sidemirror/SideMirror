@@ -3,6 +3,25 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.6</title>
+      <pubDate>Mon, 14 Dec 2026 15:43:33 -0600</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>2.15.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes for Jetty docks on the right, and a round of smaller fixes.</p>
+<ul>
+<li>With Jetty drawn over Apple's Dock, pointing at the gap between two Jetty icons could show the cards for the Apple icon hidden underneath, placed against the wrong dock. SideMirror now ignores Apple icons that Jetty covers.</li>
+<li>A Dock or Jetty read that failed partway no longer empties or misplaces the icons; SideMirror keeps the last good read.</li>
+<li>Window pictures keep their shape after a window is resized.</li>
+<li>New Window no longer holds up the cards while a slow app answers.</li>
+<li>New Window skips Chrome's Incognito item as well as Private ones.</li>
+<li>A card at the end of the fan no longer shrinks every card while it is hovered.</li>
+<li>PocketPost accounts with an odd entry still show; only the odd entry is left out.</li>
+<li>Help keeps its place when it is reopened, and its update section now mentions the setting for automatic installs.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.6/SideMirror-2.15.6.dmg" length="3239032" type="application/octet-stream" sparkle:edSignature="LnSU+D9trABdvNjwoErLgC1SY4WAArKez16oF0aqmU9m8Xpvr09dxc2nNJU11gdt9MtOvQDxqVNxxdXRD5dXCQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.5</title>
       <pubDate>Mon, 14 Dec 2026 13:05:55 -0600</pubDate>
       <sparkle:version>34</sparkle:version>
