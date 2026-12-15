@@ -3,6 +3,19 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.8</title>
+      <pubDate>Mon, 14 Dec 2026 20:39:18 -0600</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>2.15.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Lighter work beside Jetty docks.</p>
+<ul>
+<li>While the pointer is on a Jetty dock, SideMirror reads the dock when the pointer arrives and then twice a second, not nonstop, so Jetty itself stays quick and the cards change apps sooner.</li>
+<li>While Jetty's icons are moving (magnification), SideMirror still follows them closely.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.8/SideMirror-2.15.8.dmg" length="3244562" type="application/octet-stream" sparkle:edSignature="S/gItyso94NQS6WF2SsCAWHudNgodfcAdJee/SM+NIJD4FIarauEG5YkI1XaCZVl9QsABxFV5Z99SYXD82oCBA=="/>
+    </item>
+    <item>
       <title>Version 2.15.7</title>
       <pubDate>Mon, 14 Dec 2026 16:48:41 -0600</pubDate>
       <sparkle:version>36</sparkle:version>
