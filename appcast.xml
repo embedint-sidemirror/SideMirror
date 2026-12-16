@@ -3,6 +3,21 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.9</title>
+      <pubDate>Wed, 16 Dec 2026 10:01:58 -0600</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>2.15.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>SideMirror has a new app ID, com.embedint.sidemirror, so macOS sees it as a new app after this update.</p>
+<ul>
+<li>Turn SideMirror back on in System Settings &gt; Privacy &amp; Security, under Accessibility and under Screen &amp; System Audio Recording. The old SideMirror entries there can be removed.</li>
+<li>If SideMirror opened at login, turn Open at login back on in SideMirror's Settings.</li>
+<li>Your cards, apps, and other SideMirror settings stay as they were, and so do your update choices.</li>
+<li>The disk image no longer carries the folder path of the Mac it was built on.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.9/SideMirror-2.15.9.dmg" length="3250243" type="application/octet-stream" sparkle:edSignature="aNijZ7g29a7Ysqw0/CJG8ajLxGQwImRHBrYlYtFYdecN9FDDysbDCoCTtWt/gWw+fA3yyXlefW2uDM8eclNwAQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.8</title>
       <pubDate>Mon, 14 Dec 2026 20:39:18 -0600</pubDate>
       <sparkle:version>37</sparkle:version>
