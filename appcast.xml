@@ -3,6 +3,19 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.11</title>
+      <pubDate>Wed, 16 Dec 2026 15:21:10 -0600</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>2.15.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Clicking an app's new window card now opens it the way the Dock does.</p>
+<ul>
+<li>When Excel (or another app) is running with no window open, its card in the fan now brings up the app's start window, as a click on its Dock icon would. Before, the click only switched to the app and nothing opened.</li>
+<li>If an app's New Window menu item is greyed out, or pressing it opens nothing within a second, SideMirror falls back to the Dock's reopen.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.11/SideMirror-2.15.11.dmg" length="3255040" type="application/octet-stream" sparkle:edSignature="lCtH4btKDW9qGEnMUJtzCgK887mtXkfKIUa6OgX22pZmtqdhx6AJvmkX8u4WuKKJgmEGvXUGG4a3uvXcKAs+AQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.10</title>
       <pubDate>Wed, 16 Dec 2026 10:45:19 -0600</pubDate>
       <sparkle:version>39</sparkle:version>
