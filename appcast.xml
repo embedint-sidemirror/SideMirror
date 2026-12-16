@@ -3,6 +3,19 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.10</title>
+      <pubDate>Wed, 16 Dec 2026 10:45:19 -0600</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>2.15.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>SideMirror no longer sets off the Screen Recording warning again and again.</p>
+<ul>
+<li>Without the Screen Recording permission, SideMirror now checks quietly and shows app icons on its cards instead of window pictures, named from each window's title. Grant the permission once in System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording to get the pictures back.</li>
+<li>SideMirror stops retrying window pictures every few seconds while the permission is missing.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.10/SideMirror-2.15.10.dmg" length="3252268" type="application/octet-stream" sparkle:edSignature="M96eYGUuZorTnmHkOnVyShJPUIsbii5pt2H81iC6CoAMj78Nx4LtD9K8t5t9mwTkv9/NZvFX8d6okB5/MWetCg=="/>
+    </item>
+    <item>
       <title>Version 2.15.9</title>
       <pubDate>Wed, 16 Dec 2026 10:01:58 -0600</pubDate>
       <sparkle:version>38</sparkle:version>
