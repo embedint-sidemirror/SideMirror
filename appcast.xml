@@ -3,6 +3,19 @@
   <channel>
     <title>SideMirror</title>
     <item>
+      <title>Version 2.15.13</title>
+      <pubDate>Sat, 26 Dec 2026 18:39:15 -0600</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>2.15.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Previews no longer cover the app names beside icons in Jetty Pro.</p>
+<ul>
+<li>Jetty Pro 1.0.27 changed how it draws the name beside an icon, and SideMirror's cards sat on top of it. The cards now start past the name, from the first moment they appear.</li>
+<li>If names are turned off in Jetty, the cards stay close to the dock.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-sidemirror/SideMirror/releases/download/v2.15.13/SideMirror-2.15.13.dmg" length="3252125" type="application/octet-stream" sparkle:edSignature="1svc7nwZq6iNZL5NXyiJo5g30ENg41ojAekeIVG631NP8wYk/Vg+I8tIl/n+zuhW2PYSej4NA6LjYdH7ysWNBw=="/>
+    </item>
+    <item>
       <title>Version 2.15.12</title>
       <pubDate>Sun, 20 Dec 2026 13:04:44 -0600</pubDate>
       <sparkle:version>41</sparkle:version>
